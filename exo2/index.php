@@ -2,7 +2,7 @@
 /*
  
  * Un script PHP commence par <?php et se termine par ?> (vu dans le slide 58).
- * Les commentaires // et /* ... */ sont vus dans le slide 59.
+ * Les commentaires //  et slache etoile  sont vus dans le slide 59.
  */
 
 // Tableau associatif "serveurs" (6 serveurs) :

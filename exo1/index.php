@@ -1,7 +1,7 @@
 <?php
 /*
- * Un script PHP commence par <?php et se termine par ?> (vu dans le slide 58).
- * Les commentaires // et /* ... */ sont vus dans le slide 59.
+  Un script PHP commence par <?php et se termine par ?> (vu dans le slide 58).
+  Les commentaires // et slache etoile sont vus dans le slide 59.
  */
 
 // Tableau associatif "etudiantsNote" : cle = nom de l'etudiant, valeur = moyenne
